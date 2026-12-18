@@ -1,0 +1,2 @@
+# seamless-boot
+深入学习uboot到Linux内核启动这一过程中可以增加哪些操作
